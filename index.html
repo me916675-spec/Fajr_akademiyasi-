@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Fajr_akademiyasi — Qur'on yodlash va kuzatish platformasi</title>
+    <link rel="icon" type="image/jpeg" href="/assets/aistudio/IMG_20261006_155959_172_7ed7767c.jpg" />
+    <meta name="description" content="Qur'on yodlash darslarini kunlik kuzatish, baholash va ustoz-ota-ona aloqasi uchun mobil-birinchi ta'lim platformasi." />
+    <meta property="og:title" content="Fajr_akademiyasi" />
+    <meta property="og:description" content="Qur'on yodlash darslarini kunlik kuzatish, baholash va ustoz-ota-ona aloqasi uchun mobil-birinchi ta'lim platformasi." />
+    <meta property="og:image" content="/assets/aistudio/IMG_20261006_155959_172_7ed7767c.jpg" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Sahifa yuklanishida tungi/tongi rejim miltillashini oldini olish
+      (function () {
+        try {
+          var saved = localStorage.getItem('fajr_theme') || 'system';
+          var isDark =
+            saved === 'dark' ||
+            (saved === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Fajr_akademiyasi",
+  "description": "Qur'on yodlash darslarini kunlik kuzatish, baholash va ustoz-ota-ona aloqasi uchun mobil-birinchi ta'lim platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
